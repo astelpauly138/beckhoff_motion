@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.beckhoff.com)",
+      "Bash(pip show:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(python3 -c \"import json; data=json.load\\(open\\('/c/Users/Astel/Desktop/beckhoff_motion/motion_progress_v2.json'\\)\\); print\\(f'v2 progress: {len\\(data\\)} URLs done'\\)\")",
+      "Bash(tee scrape_log_v3.txt)"
+    ]
+  }
+}
